@@ -3,7 +3,7 @@
 Biomes in mod are volumetric - they have vertical and horizontal variance. As a result you can find another biome digging up or down. Each biome has unique environment and plants.
 
 ## Biome List:
-* [Empty Nether](https://github.com/paulevsGitch/BetterNether/wiki/Biomes#empty-nether)
+* [Empty Nether](https://github.com/brandonJensen/BetterNetherFork/wiki/Biomes#empty-nether)
 * [Gravel Desert](https://github.com/paulevsGitch/BetterNether/wiki/Biomes#gravel-desert)
 * [Magma Land](https://github.com/paulevsGitch/BetterNether/wiki/Biomes#magma-land)
 * [Mushroom Forest](https://github.com/paulevsGitch/BetterNether/wiki/Biomes#mushroom-forest)
