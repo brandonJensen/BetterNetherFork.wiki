@@ -29,6 +29,58 @@ Biomes in mod are volumetric - they have vertical and horizontal variance. As a 
 
 <table width="100%">
 	<tr>
+		<td colspan="2"><h2>Empty Nether</h2></td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<div align="justify">
+				<b>Empty Nether</b> is barren nether with patches of glowstone and spotted with fires.
+			</div>
+			<br>
+			<ul>
+				<li><b>Fog Color:</b> Orange</li>
+				<li><b>Terrain:</b> Netherrack</li>
+				<li>
+					<b>Plants:</b>
+					<ul>
+						<li>[[Agave|Plants#agave]]</li>
+						<li>[[Barrel Cactus|Plants#barrel-cactus]]</li>
+						<li>[[Nether Cactus|Plants#nether-cactus]]</li>
+					</ul>
+				</li>
+				<li>
+					<b>Mobs:</b>
+					<ul>
+						<li>[[Firefly|Mobs#firefly]]</li>
+						<li>[[Hydrogen Jellyfish|Mobs#hydrogen-jellyfish]]</li>
+						<li>[[Naga|Mobs#naga]]</li>
+						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman (rare)</a></li>
+						<li><a href="https://minecraft.gamepedia.com/Hoglin">Hoglin</a></li>
+						<li><a href="https://minecraft.gamepedia.com/Magma_Cube">Magma Cube (rare)</a></li>
+						<li><a href="https://minecraft.gamepedia.com/Piglin">Piglin</a></li>
+						<li><a href="https://minecraft.gamepedia.com/Strider">Strider (in lava)</a></li>
+						<li><a href="https://minecraft.gamepedia.com/Zombie_Pigman">Zombified Piglin</a></li>
+					</ul>
+				</li>
+			</ul>
+		</td>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/gravel_desert.png" width="400">
+			</div>
+			<div align="center">
+				<b>Pre 1.16:</b>
+			</div>
+			<div align="center">
+				<img src="./images/biomes/gravel_desert_2.png" width="400">
+			</div>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
 		<td colspan="2"><h2>Gravel Desert</h2></td>
 	</tr>
 	<tr>
